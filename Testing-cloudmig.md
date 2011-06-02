@@ -18,9 +18,18 @@ Here is an exhaustive list (we hope) of the tests to conduct before validating a
     * with multiple buckets
 * Interrupting and resuming a migration
     * Interrupting:
-        * with ^C (only signal caught by the tool)
+        * with ^C (SIGINT: only signal caught by the tool)
         * with another method (other signal: not caught by the tool)
     * Resuming
 * Deleting source data
     * Deletes only the transferred buckets
     * Deletes only the transferred files within the transferred buckets
+* Logging
+    * Still displays the errors on the standard error output in foreground mode
+    * Everything is logged into the given logfile
+* Background mode
+    * Displays nothing on the standard error output after going into background (after args/config retrieval)
+    * Sets the logfile to "cloudmig.log" by default
+* Configuration
+    * Accepts correctly every (but config, src-profile and dst-profile) equivalent to the command-line arguments
+    * Prevents the tool start if source of destination sections were absent/empty
