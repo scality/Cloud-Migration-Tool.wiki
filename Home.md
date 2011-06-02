@@ -1,0 +1,1 @@
+Welcome to the Scality-Cloud-Migration-Tool wiki!
