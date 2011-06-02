@@ -1,0 +1,5 @@
+In order to complement the help the manpages can provide, here are the questions we often have to answer about our tool. We hope they will help you, but if you do not find an answer to our question, do not hesitate to create an issue on the [tracker](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues/) !
+
+### Why is my migrated bucket named cloudmig-12332874-bucketname ?
+
+When the tool cannot create or use a destination bucket with the same name as the source one, it creates a computed name. This name contains the name of the tool (cloudmig), the timestamp at creation time (the number you can read) and the original name of the source bucket (the last part of the computed name). If you need a specific destination bucket name, please use the --buckets options, formatted accordingly to the manual page.
