@@ -27,11 +27,10 @@ Currently, the supported providers are:
 
 ## Enhancement requests, questions, and development participation
 ### Requesting new features
-Many features are yet to be implemented. Planned enchancements are listed on  
-[Cloudmig's planned enhancements](http://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues?labels=enhancement&sort=created&direction=desc&state=open&page=1). If a feature that you require is not listed or implemented, you can create an issue for the enhancement on the [tracker](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues/).
+Many features are yet to be implemented. The [Cloudmig's planned enhancements](http://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues?labels=enhancement&sort=created&direction=desc&state=open&page=1) page lists all planned enhancements. If a feature that you require is not listed or implemented, please create an issue for the enhancement on the [tracker](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues/).
  
 ### Finding answers to your questions
-A list of frequently asked questions was put together for you, who are searching for help :  
+A list of frequently asked questions is available for consultation at the following link:  
 [Frequently Asked Questions](http://github.com/Joacchim/Scality-Cloud-Migration-Tool/wiki/FAQ)  
 
 ### Taking part in cloudmig tool development
