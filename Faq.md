@@ -1,4 +1,4 @@
-In order to complement the help the manpages provide, the following are frequently asked questions about the [cloudmig](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/wiki/Home/_edit) tool. If you do not find an answer to your questions here, do not hesitate to create an issue on the [tracker](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues/)!
+In order to complement the help the manpages provide, the following are frequently asked questions about the [cloudmig](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/wiki/Home) tool. If you do not find an answer to your questions here, do not hesitate to create an issue on the [tracker](https://github.com/Joacchim/Scality-Cloud-Migration-Tool/issues/)!
 
 ### Why is my migrated bucket named cloudmig-12332874-bucketname?
 
