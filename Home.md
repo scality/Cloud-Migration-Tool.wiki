@@ -9,7 +9,7 @@ The cloudmig tool offers the following features:
 
 * Account-to-account migration with or without source/destination bucket associations
 * Bucket-to-bucket migration within the same or in different accounts
-* Ability to resume an interrupted migration from any location (given the same configuration)
+* Ability to resume an interrupted migration from any location 
 * Ability to delete source data after a successful migration
 * Background mode
 * Logging to a file
