@@ -1,14 +1,17 @@
+
 To avoid regressions or breaking anything within the program, everything must be thoroughly tested after each feature addition. If you add a new feature, please update this page to describe any tests associated with the feature that you add.
 
 The following is a list of tests to conduct before validating a new feature:
 
-* Migrate one bucket to another (all sizes):
-    * without source-destination bucket association
-        * on the same account/storage space: computation of bucket name (cloudmig-timestamp-bucketname)
+* Migrate one bucket to another (with bucket sizes ranging from several bytes to several gigabytes):
+    * without naming a destination bucket:
+        * on the same account/storage space (computation of bucket name as cloudmig-timestamp-bucketname)
         * on two different storage spaces:
-            * if bucket already exists: computation of bucket name (cloudmig-timestamp-bucketname)
-            * if bucket does not exist: creation of a new bucket with the same name as the source
-    * with source-destination bucket association:
+            * if source bucket name already exists in any account on the destination storage system   
+              (computation of new bucket name as cloudmig-timestamp-bucketname)
+            * if source bucket name does not exist in the destination storage system   
+              (creation of a new bucket with the same name as the source)
+    * using the option to name a destination bucket:
         * within the same account (moving a bucket)
         * between two accounts
 * Migrate one account to another:
