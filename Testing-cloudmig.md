@@ -4,12 +4,13 @@ The following is a list of tests to conduct before validating a new feature:
 
 * Migrate one bucket to another (with bucket sizes ranging from several bytes to several gigabytes):
     * without naming a destination bucket:
-        * on the same account/storage space (computation of bucket name as cloudmig-timestamp-bucketname)
+        * on the same account/storage space 
+           _(computation of bucket name as cloudmig-timestamp-bucketname)_
         * on two different storage spaces:
             * if source bucket name already exists in any account on the destination storage system   
-              (computation of new bucket name as cloudmig-timestamp-bucketname)
+                 _(computation of new bucket name as cloudmig-timestamp-bucketname)_
             * if source bucket name does not exist in the destination storage system   
-              (creation of a new bucket with the same name as the source)
+                 _(creation of a new bucket with the same name as the source)_
     * using the option to name a destination bucket:
         * within the same account (moving a bucket)
         * between two accounts
