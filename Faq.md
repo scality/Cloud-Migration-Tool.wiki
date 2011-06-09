@@ -2,4 +2,4 @@ This page lists frequently asked questions about the [cloudmig](https://github.c
 
 ### Why is my migrated bucket named cloudmig-12332874-bucketname?
 
-When the tool cannot create or use a destination bucket with the same name as the source, it creates a computed name. This name contains the name of the tool, the timestamp at creation time, and the original name of the source bucket. If you need a specific destination bucket name, use the --buckets options, formatted as described on the manual page.
+When the tool cannot create or use a destination bucket with the same name as the source, it creates a computed name. This name contains the name of the tool, the timestamp at creation time, and the original name of the source bucket. If you need a specific destination bucket name, use the --buckets option, formatted as described on the manual page.
