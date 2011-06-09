@@ -1,4 +1,3 @@
-
 To avoid regressions or breaking anything within the program, everything must be thoroughly tested after each feature addition. If you add a new feature, please update this page to describe any tests associated with the feature that you add.
 
 The following is a list of tests to conduct before validating a new feature:
@@ -22,7 +21,7 @@ The following is a list of tests to conduct before validating a new feature:
 * Interrupt and resume a migration:
     * Interrupt migration:
         * with ^C (SIGINT: only signal caught by the tool)
-        * with another method (other signal: not caught by the tool)
+        * with another method (any other signal not caught by the tool)
     * Resume migration
 * Delete source data:
     * Delete only the transferred buckets
