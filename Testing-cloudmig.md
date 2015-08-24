@@ -1,12 +1,14 @@
 To avoid regressions or breaking anything within the program, everything must be thoroughly tested after each feature addition. If you add a new feature, please update this page to describe any tests associated with the feature that you add.
 
+A testing framework for Cloudmig is currently in development, and shall be made available soon, in order to help test the multiple scenarios.
+
 The following is a list of tests to conduct before validating a new feature:
 
 * Migrate one bucket to another (with bucket sizes ranging from several bytes to several gigabytes):
-    * without naming a destination bucket:
-        * on the same account/storage space 
+    * without naming a destination bucket (Currently not supported):
+        * on the same account/storage space (source/destination)
            _(computation of bucket name as cloudmig-timestamp-bucketname)_
-        * on two different storage spaces:
+        * on two different storage spaces (source/destination):
             * if source bucket name already exists in any account on the destination storage system   
                  _(computation of new bucket name as cloudmig-timestamp-bucketname)_
             * if source bucket name does not exist in the destination storage system   
@@ -22,11 +24,15 @@ The following is a list of tests to conduct before validating a new feature:
 * Interrupt and resume a migration:
     * Interrupt migration:
         * with ^C (SIGINT: only signal caught by the tool)
-        * with another method (any other signal not caught by the tool)
+        * with another method (any other signal not caught by the tool, ABORT for instance)
     * Resume migration
 * Delete source data:
-    * Delete only the transferred buckets
-    * Delete only the transferred files within the transferred buckets
+    * Try with the option activated:
+        * Ensure only the transferred files within the transferred buckets were deleted.
+        * Ensure the Status data is removed.
+    * Try without the option activated:
+        * Ensure that the files are still around within Source bucket
+        * Ensure that the files are still around within the status bucket (Can be done by trying tu re-start the migration, which will end up migration nothing).
 * Review log output:
     * Test that errors display in the standard error output (foreground mode)
     * Test that everything is logged to the tool log file
