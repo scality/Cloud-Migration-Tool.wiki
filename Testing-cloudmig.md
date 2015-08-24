@@ -5,7 +5,7 @@ A testing framework for Cloudmig is currently in development, and shall be made 
 The following is a list of tests to conduct before validating a new feature:
 
 * Migrate one bucket to another (with bucket sizes ranging from several bytes to several gigabytes):
-    * without naming a destination bucket (Currently not supported):
+    * without naming a destination bucket (_**Currently not supported**_):
         * on the same account/storage space (source/destination)
            _(computation of bucket name as cloudmig-timestamp-bucketname)_
         * on two different storage spaces (source/destination):
