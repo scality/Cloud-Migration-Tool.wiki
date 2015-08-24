@@ -7,12 +7,13 @@ This wiki is open to anyone who wants to use the tool or participate in its deve
 ### Current cloudmig features
 The cloudmig tool offers the following features:  
 
-* Account-to-account migration with or without source/destination bucket associations
+* Account-to-account migration with source/destination bucket associations (no full-account migration available at this point without listing explicitly the buckets)
 * Bucket-to-bucket migration within the same or in different accounts
 * Ability to resume an interrupted migration from any location 
 * Ability to delete source data after a successful migration
 * Background mode
 * Logging to a file
+* Ability to view the status of an ongoing migration through an ncurses viewer
 
 For more information, see the manual page provided with the cloudmig tool.
 
@@ -23,7 +24,8 @@ Currently, the supported providers are:
 
  * Amazon S3
  * Scality
- * ...
+ * CDMI
+ * Posix (Local Filesystem Storage)
 
 ## Enhancement requests, questions, and development participation
 ### Requesting new features
