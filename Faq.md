@@ -12,16 +12,18 @@ The tool currently overwrites any file present in the destination, with the asso
 
 Those names are actually the paths (in the form bucket:/path/to/base) that are to be migrated from the source account, which are URL-encoded, in order to avoid any conflict related to the presence of a '/' delimiter in the given prefix path. First, the directory or bucket is named after the source and the destination hosts, concatenated with periods.
 A few files can be around in that directory:
-    * .cloudmig - The global status file, referencing a rough status for all buckets migrated between the same source and destination accounts.
-    * The Bucket Status files, in json format, named after the url-encoded source path to migrate ( _url\_encode(bucket:/path/to/base/)_ )
-    * The Bucket Status directory, named after the url-encoded source path to migrate ( _url\_encode(bucket:/path/to/base/)_ ). This directory can contain json files for ongoing bigfile migrations.
-        * Temporary File Transfer status, in json format, named after the file's index within the Bucket Status file.
+
+* .cloudmig - The global status file, referencing a rough status for all buckets migrated between the same source and destination accounts.
+* The Bucket Status files, in json format, named after the url-encoded source path to migrate ( _url\_encode(bucket:/path/to/base/)_ )
+* The Bucket Status directory, named after the url-encoded source path to migrate ( _url\_encode(bucket:/path/to/base/)_ ). This directory can contain json files for ongoing bigfile migrations.
+* Temporary File Transfer status, in json format, named after the file's index within the Bucket Status file.
 
 For instance, if we were migrating data from a POSIX setup to another POSIX path, we would get the following files:
-    * Status Storage's Bucket/Directory name: cloudmig.local_posix.to.local_posix
-    * Status Bucket File: "%00%3a%2f.json", the result of url_encode(":/home/user")+".json"
-    * Status Bucket directory: "%00%3a%2f", the result of url_encode(":/home/user")
-        * Temporary Status file in Status Bucket directorym named after its index within the Bucket Status file: "%00%3a%2f/0.json"
+
+* Status Storage's Bucket/Directory name: cloudmig.local_posix.to.local_posix
+* Status Bucket File: "%00%3a%2f.json", the result of url_encode(":/home/user")+".json"
+* Status Bucket directory: "%00%3a%2f", the result of url_encode(":/home/user")
+* Temporary Status file in Status Bucket directorym named after its index within the Bucket Status file: "%00%3a%2f/0.json"
 
 ### Can I migrate a whole account at once, using cloudmig ?
 
